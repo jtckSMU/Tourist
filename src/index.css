@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+/* Disqus embed compatibility: its color-scheme detection parses the computed
+   colors of #disqus_thread and its links, and chokes on Tailwind v4's oklch()
+   values (parseColor error aborts the iframe render). Pin parseable colors. */
+#disqus_thread {
+  color: #0f172a;
+  background-color: #ffffff;
+}
+#disqus_thread a {
+  color: #e11d48;
+  background-color: #ffffff;
+}

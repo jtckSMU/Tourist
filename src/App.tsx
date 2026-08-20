@@ -11,6 +11,7 @@ import { ChatDrawer } from './components/ChatDrawer';
 import { LiveCityDashboard } from './components/LiveCityDashboard';
 import { CrowdRadar } from './components/CrowdRadar';
 import { ExchangeRatePanel, FxResponse } from './components/ExchangeRatePanel';
+import { TalkToUs } from './components/TalkToUs';
 import { Attraction, LiveWeatherData, LiveTransportData, LiveAttractionPass } from './types';
 import { GUIDE_PROFILE } from './data/singaporeData';
 import { MessageSquare, Award, Heart, Sparkles, MapPin, Compass, Radio } from 'lucide-react';
@@ -121,6 +122,7 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <TransportHelper onOpenChatWithQuery={handleOpenChatWithPrompt} />
             </div>
+            <TalkToUs />
           </>
         )}
 
