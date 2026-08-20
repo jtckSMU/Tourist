@@ -1,0 +1,6 @@
+{
+  "name": "Singapore Travel Concierge",
+  "description": "Interactive Singapore tour guide and smart travel concierge featuring licensed STB guide Dawn Tan, curated Marina Bay itineraries, audio guides, hawker food explorer, and AI travel planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
